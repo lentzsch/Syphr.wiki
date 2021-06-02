@@ -1,4 +1,3 @@
-# Database Schema
 
 ```
 Table users {
