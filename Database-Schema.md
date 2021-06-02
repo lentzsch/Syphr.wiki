@@ -1,5 +1,6 @@
 # Database Schema
 
+```
 Table users {
   id int [pk, increment] // auto-increment
   codeName varchar
@@ -13,13 +14,14 @@ Table users {
 Table messages {
   id int [pk, increment]
   message text
-  selfDesctructDate date
+  selfDestructDate date
   senderId int
-  recieverId int
+  receiverId int
 }
 
 
 
 Ref: "users"."id" < "messages"."senderId"
 
-Ref: "users"."id" < "messages"."recieverId"
+Ref: "users"."id" < "messages"."receiverId"
+```
